@@ -45,7 +45,7 @@ Most importantly, I believe that learning should be enjoyable, and I always make
 
 - [Midterm lab Task #1](https://github.com/abiehanzallah-sketch/JavaLabtask/blob/main/Java%20Codes/Laboratory%20task%201.pdf)
 - [Midterm lab Task #2](https://github.com/abiehanzallah-sketch/JavaLabtask/blob/main/Java%20Codes/lab%20task%202%20Docs.pdf)
-- [Midterm lab Task #3](https://github.com/abiehanzallah-sketch/JavaLabtask/blob/main/Java%20Codes/lab%20task%202%20Docs.pdf)
+- [Midterm lab Task #3](https://github.com/abiehanzallah-sketch/JavaLabtask/blob/main/Java%20Codes/Midterm_Task_3_Documentation%20(1).pdf)
 - [Midterm lab Task #4](https://github.com/abiehanzallah-sketch/JavaLabtask/blob/main/Java%20Codes/lab%20task%202%20Docs.pdf)
   
 ## ⚡ Fun Facts About Me
